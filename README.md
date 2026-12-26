@@ -6,6 +6,8 @@
 
 *A moving image unfolded through time, rendered as a real-time 3D WebGL spacetime volume directly in your browser.*
 
+**[Live Demo](https://artorki.github.io/4D/)**
+
 ![Single-File App](https://img.shields.io/badge/Architecture-Single--File%20HTML-00e5ff?style=flat-square)
 ![Three.js](https://img.shields.io/badge/Three.js-r128-black?style=flat-square&logo=three.js)
 ![WebGL](https://img.shields.io/badge/Renderer-WebGL%20%2B%20OrbitControls-1e293b?style=flat-square)
