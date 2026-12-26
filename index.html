@@ -562,7 +562,7 @@
             <span>SPACE / TIME STUDY</span>
         </div>
         <div class="header-main-title">Video Summagator</div>
-        <div class="header-subtitle">A moving image, unfolded into 4D space-time.</div>
+        <div class="header-subtitle">A moving image unfolded through time • a view of 4D spacetime.</div>
     </div>
 
     <!-- Top Toolbar: Mode Switcher & Camera View Presets -->
@@ -576,7 +576,7 @@
 
         <!-- Camera Angles -->
         <button class="btn-cam-view active" id="cam-orbit" onclick="setCameraView('orbit')">Orbit 3D</button>
-        <button class="btn-cam-view" id="cam-side" onclick="setCameraView('side')" title="Minkowski Spacetime (Y-Time)">Side (Y-T)</button>
+        <button class="btn-cam-view" id="cam-side" onclick="setCameraView('side')" title="Spatial height versus time (Y–T)">Side (Y-T)</button>
         <button class="btn-cam-view" id="cam-top" onclick="setCameraView('top')" title="Slitscan (X-Time)">Top (X-T)</button>
         <button class="btn-cam-view" id="cam-front" onclick="setCameraView('front')" title="Spatial Frame (X-Y)">Front (X-Y)</button>
     </div>
@@ -591,7 +591,7 @@
         <div class="sf-header-line">
             <span class="sf-label">SELECTED FRAME</span>
             <span class="sf-time" id="sf-timestamp-text">00:04.50</span>
-            <span class="sf-samples-count" id="sf-sample-num">Sample 072 / 160</span>
+            <span class="sf-samples-count" id="sf-sample-num" title="Nearest volume sample to the selected time">Sample 073 / 160</span>
         </div>
         <div class="sf-preview-frame">
             <canvas id="preview-canvas" width="320" height="180"></canvas>
@@ -686,7 +686,7 @@
             <input type="range" id="sidebar-slider-time" min="0" max="10" step="0.02" value="4.50" aria-label="Time Slider">
 
             <div style="display:grid; grid-template-columns: 1fr 1fr; gap:6px; margin-top:4px;">
-                <button class="btn-sleek" id="btn-play-pause" onclick="togglePlayback()">Play</button>
+                <button class="btn-sleek" id="btn-play-pause" onclick="togglePlayback()">Pause</button>
                 <button class="btn-sleek" onclick="seekNormalized(0.0)">Return to start</button>
             </div>
 
@@ -734,7 +734,7 @@
             </div>
 
             <div class="row-item">
-                <span class="label-text">Worldline Paths</span>
+                <span class="label-text" id="trajectory-label">Worldline Paths</span>
                 <input type="checkbox" id="checkbox-worldline-paths" checked style="cursor:pointer;" aria-label="Toggle Trajectory Paths">
             </div>
 
@@ -755,19 +755,23 @@
         <div class="section-block">
             <div class="block-title"><span>Theoretical Physics (مبانی نظری)</span></div>
             <div class="theory-drawer">
-                <b>• مکعب فضا-زمان بلورین (Space-Time Cube):</b> وجوه خارجی مکعب (سقف، کف، چپ و راست) با بافت‌های پیوسته اسلیت‌اسکن (EPI) لبه‌های تصویر در طول زمان پوشانده شده و حجم فضا-زمان را به یک قالب یکپارچه و فیزیکی شبیه ویدیوی مرجع تبدیل می‌کند.
+                <b>• فضا-زمان چهاربعدی:</b> در نسبیت، هر رویداد با سه مختصات مکانی و یک مختصات زمانی مشخص می‌شود. در این نمایش، یک تصویر دوبعدی (X,Y) در امتداد زمان (T) قرار می‌گیرد و بعد مکانی سوم حذف یا در تصویر فرافکنی شده است. مقیاس عمق زمان صرفاً برای نمایش است.
+                <br><br>
+                <b>• جهان بلوکی (Block Universe):</b> تمام رویدادهای گذشته، حال و آیندهٔ یک تاریخ در یک ساختار دیده می‌شوند؛ برش متحرک «اکنون» تجربهٔ ناظر را نشان می‌دهد. در نسبیت هم‌زمانی به چارچوب ناظر وابسته است و «اکنون» جهانی وجود ندارد.
+                <br><br>
+                <b>• مکعب فضا-زمان بلورین (Space-Time Cube):</b> وجوه خارجی مکعب (سقف، کف، چپ و راست) با بافت‌های اسلیت‌اسکن (EPI) نمونه‌های لبهٔ تصویر در طول زمان پوشانده شده و حجم فضا-زمان را به یک قالب یکپارچه و فیزیکی شبیه ویدیوی مرجع تبدیل می‌کند.
                 <br><br>
                 <b>• برش تیغه‌ای حال (Internal Slicing):</b> فریم اکنون همانند یک اسکنر اپتیکی با وضوح ۱۰۰٪ و فریم‌لاین نئونی ظریف در محور عمق زمان جابجا می‌شود.
                 <br><br>
-                <b>• همگرایی چندجهانی (Multiverse Convergence):</b> در حالت Crystal، مکعب بر اساس شاخهٔ انتخابی متصل می‌شود؛ در حالت Exploded، انشعاب ۴ مسیر در فضای سه‌بعدی باز می‌شود.
+                <b>• همگرایی چندجهانی (Multiverse Convergence):</b> چهار شاخه، تاریخ‌های فرضی جایگزین با گذشتهٔ مشترک‌اند؛ انتخاب شاخه نمایش تاریخ تجربه‌شده را تعیین می‌کند. این شکل، اثبات فیزیکی جهان‌های موازی یا پیش‌بینی کوانتومی نیست. جداسازی شاخه‌ها در حالت Exploded برای دیدن آن‌هاست.
             </div>
         </div>
 
         <!-- Metadata Footer -->
         <div class="sidebar-metadata-footer" id="sidebar-meta-footer">
-            egg_free_fall_multiverse_1080p.mp4<br>
-            10.00s • 1920 × 1080 • Spacetime Cube<br>
-            160 temporal samples • 320 × 180 per frame<br>
+            Procedural egg scenario<br>
+            10.00s • Spacetime Cube<br>
+            160 time samples • 320 × 180 per frame<br>
             <span style="color:#3f3f46;">Your video stays in this browser.</span>
         </div>
     </div>
@@ -879,7 +883,7 @@
         }
 
         function drawSplatter(ctx, cx, cy, prog) {
-            const spread = Math.min(1.0, prog * 2.0);
+            const spread = Math.max(0.001, Math.min(1.0, prog * 2.0));
 
             ctx.save();
             const whiteGrad = ctx.createRadialGradient(cx, cy + 12, 10, cx, cy + 12, 45 * spread);
@@ -929,117 +933,82 @@
             ctx.restore();
         }
 
-        function renderScene(ctx, w, h, tSec, branchId, isPast = false, transparentBg = false) {
-            if (transparentBg) {
-                ctx.clearRect(0, 0, w, h);
-            } else {
-                ctx.fillStyle = '#050508';
-                ctx.fillRect(0, 0, w, h);
 
+        // Normalized image coordinates. The shared fall obeys y = y0 + g*t²/2;
+        // image distances and branch-specific contact forces are illustrative.
+        const EGG = { startY: 0.12, forkY: 0.68, floorY: 0.86, halfHeight: 0.105 };
+        function eggImpactTime() {
+            const { startY, forkY, floorY, halfHeight } = EGG;
+            return APP.criticalMoment * Math.sqrt((floorY - halfHeight - startY) / (forkY - startY));
+        }
+
+        function eggPose(tSec, branchId) {
+            const critical = APP.criticalMoment;
+            const duration = APP.duration;
+            const { startY, forkY, floorY, halfHeight } = EGG;
+            const impactY = floorY - halfHeight;
+            const g = 2 * (forkY - startY) / (critical * critical);
+            const impactTime = eggImpactTime();
+            const t = Math.max(0, Math.min(duration, tSec));
+            const rest = { y: impactY, angle: 0, cracked: false, shattered: false };
+
+            if (t <= critical || (branchId !== 0 && t < impactTime)) {
+                return { ...rest, y: startY + 0.5 * g * t * t };
+            }
+            if (branchId === 0) {
+                const velocity = g * critical;
+                const stoppingDistance = 0.04;
+                const stoppingTime = 2 * stoppingDistance / velocity;
+                const elapsed = Math.min(t - critical, stoppingTime);
+                return { ...rest, y: forkY + velocity * elapsed - velocity * elapsed * elapsed / (2 * stoppingTime) };
+            }
+            if (branchId === 2) return { ...rest, cracked: true };
+            if (branchId === 3) {
+                return { ...rest, shattered: t > impactTime, spread: Math.min(1, (t - impactTime) / Math.max(0.001, duration - impactTime)) };
+            }
+
+            // Ballistic rebounds with a fixed coefficient of restitution.
+            let elapsed = t - impactTime;
+            let speed = g * impactTime * 0.35;
+            while (speed > 0.002) {
+                const flightTime = 2 * speed / g;
+                if (elapsed < flightTime) {
+                    return { ...rest, y: impactY - speed * elapsed + 0.5 * g * elapsed * elapsed };
+                }
+                elapsed -= flightTime;
+                speed *= 0.35;
+            }
+            return rest;
+        }
+
+        function renderScene(ctx, w, h, tSec, branchId, transparentBg = false) {
+            ctx.clearRect(0, 0, w, h);
+            ctx.save();
+            // Use one drawing coordinate system at every texture resolution.
+            ctx.scale(w / 320, h / 180);
+            const cx = 160, height = 180;
+            const eggW = 320 * 0.088, eggH = height * 0.21;
+            const pose = eggPose(tSec, branchId);
+            if (!transparentBg) {
+                ctx.fillStyle = '#050508';
+                ctx.fillRect(0, 0, 320, height);
                 ctx.strokeStyle = '#1f1f23';
                 ctx.lineWidth = 1;
                 ctx.beginPath();
-                ctx.moveTo(w * 0.15, h * 0.85);
-                ctx.lineTo(w * 0.85, h * 0.85);
+                ctx.moveTo(48, height * 0.86);
+                ctx.lineTo(272, height * 0.86);
                 ctx.stroke();
             }
-
-            const cx = w / 2;
-            const eggW = w * 0.088;
-            const eggH = h * 0.21;
-
-            let eggY, eggAngle = 0;
-
-            const criticalTime = Math.max(0.001, APP && Number.isFinite(APP.criticalMoment) ? APP.criticalMoment : 4.5);
-            const sceneDuration = Math.max(criticalTime + 0.001, APP && Number.isFinite(APP.duration) ? APP.duration : 10.0);
-
-            if (tSec <= criticalTime) {
-                const prog = Math.max(0, Math.min(1.0, tSec / criticalTime));
-                const topY = h * 0.12;
-                const bottomY = h * 0.68;
-                eggY = topY + Math.pow(prog, 1.6) * (bottomY - topY);
-                eggAngle = Math.sin(prog * Math.PI * 3) * 0.12;
-
-                if (isPast) {
-                    ctx.save();
-                    const streakCount = 4;
-                    for (let s = 1; s <= streakCount; s++) {
-                        const sy = eggY - s * (h * 0.07);
-                        if (sy > h * 0.05) {
-                            ctx.globalAlpha = 0.3 / s;
-                            drawEggShape(ctx, cx, sy, eggW * 0.88, eggH * 1.08, eggAngle);
-                        }
-                    }
-                    ctx.restore();
-                }
-
-                drawEggShape(ctx, cx, eggY, eggW, eggH, eggAngle);
-            } else {
-                const fProg = Math.max(0, Math.min(1.0, (tSec - criticalTime) / Math.max(0.001, sceneDuration - criticalTime)));
-                const settleY = h * 0.72;
-
-                if (branchId === 0) {
-                    const handProg = Math.min(1.0, fProg * 2.2);
-                    const handY = h * 0.95 - handProg * (h * 0.22);
-                    drawHand(ctx, cx, handY);
-
-                    eggY = h * 0.68 + Math.min(1.0, fProg * 1.5) * (h * 0.05);
-                    eggAngle = 0.05 * Math.sin(fProg * Math.PI * 2);
-                    drawEggShape(ctx, cx, eggY, eggW, eggH, eggAngle);
-
-                } else if (branchId === 1) {
-                    const impactTime = 0.18;
-                    if (fProg < impactTime) {
-                        eggY = h * 0.68 + (fProg / impactTime) * (h * 0.08);
-                        eggAngle = 0.08;
-                    } else {
-                        const bounceProg = (fProg - impactTime) / (1.0 - impactTime);
-                        const bounceHeight = Math.sin(bounceProg * Math.PI * 3.5) * (h * 0.1) * Math.exp(-bounceProg * 3.8);
-                        eggY = settleY - Math.max(0, bounceHeight);
-                        eggAngle = Math.sin(bounceProg * Math.PI * 2) * 0.14 * Math.exp(-bounceProg * 2.8);
-                    }
-
-                    ctx.strokeStyle = '#27272a';
-                    ctx.lineWidth = 1;
-                    ctx.beginPath();
-                    ctx.moveTo(cx - 35, h * 0.86);
-                    ctx.lineTo(cx + 35, h * 0.86);
-                    ctx.stroke();
-
-                    drawEggShape(ctx, cx, eggY, eggW, eggH, eggAngle);
-
-                } else if (branchId === 2) {
-                    const impactTime = 0.18;
-                    if (fProg < impactTime) {
-                        eggY = h * 0.68 + (fProg / impactTime) * (h * 0.08);
-                    } else {
-                        eggY = settleY;
-                    }
-
-                    ctx.strokeStyle = '#27272a';
-                    ctx.lineWidth = 1;
-                    ctx.beginPath();
-                    ctx.moveTo(cx - 35, h * 0.86);
-                    ctx.lineTo(cx + 35, h * 0.86);
-                    ctx.stroke();
-
-                    drawEggShape(ctx, cx, eggY, eggW, eggH, 0.08);
-
-                    if (fProg >= impactTime) {
-                        drawCracks(ctx, cx, eggY, eggW, eggH);
-                    }
-
-                } else {
-                    const impactTime = 0.18;
-                    if (fProg < impactTime) {
-                        eggY = h * 0.68 + (fProg / impactTime) * (h * 0.08);
-                        drawEggShape(ctx, cx, eggY, eggW, eggH, 0.1);
-                    } else {
-                        const shatterProg = (fProg - impactTime) / (1.0 - impactTime);
-                        drawSplatter(ctx, cx, h * 0.76, shatterProg);
-                    }
-                }
+            if (branchId === 0 && tSec > APP.criticalMoment) {
+                drawHand(ctx, cx, pose.y * height + eggH * 0.58);
             }
+            if (pose.shattered) {
+                drawSplatter(ctx, cx, height * 0.76, pose.spread);
+            } else {
+                drawEggShape(ctx, cx, pose.y * height, eggW, eggH, pose.angle);
+                if (pose.cracked) drawCracks(ctx, cx, pose.y * height, eggW, eggH);
+            }
+            ctx.restore();
         }
 
         // =========================================================================
@@ -1194,7 +1163,7 @@
 
         const baseBoxLength = 26;
         const boxWidth = 14;
-        const boxHeight = 8;
+        const boxHeight = boxWidth * 9 / 16;
 
         const APP_DEFAULTS = {
             duration: 10.0,
@@ -1263,6 +1232,17 @@
         root4D.add(tickStart);
         root4D.add(tickEnd);
 
+        function updateEndTick() {
+            const texture = tickEnd.material.map;
+            const canvas = texture.image;
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#888892';
+            ctx.font = '20px "JetBrains Mono", monospace';
+            ctx.fillText(APP.duration.toFixed(2) + 's', 8, 30, canvas.width - 16);
+            texture.needsUpdate = true;
+        }
+
         // =========================================================================
         // 5. SOLID SPACE-TIME CUBE WALLS (SLIT-SCAN / EPI ORTHOGONAL FACES)
         // =========================================================================
@@ -1330,6 +1310,9 @@
         // Top Wall: X-Z plane, Y = +boxHeight/2
         const topGeom = new THREE.PlaneGeometry(boxWidth, baseBoxLength);
         topGeom.rotateX(Math.PI / 2);
+        // Canvas row zero is the start of time (-Z) on both horizontal walls.
+        const topUV = topGeom.attributes.uv;
+        for (let i = 0; i < topUV.count; i++) topUV.setY(i, 1 - topUV.getY(i));
         const topWallMesh = createWallMesh(topGeom, wallTopTex);
         topWallMesh.position.y = boxHeight / 2;
         cubeWallsGroup.add(topWallMesh);
@@ -1351,6 +1334,9 @@
         // Right Wall: Y-Z plane, X = +boxWidth/2
         const rightGeom = new THREE.PlaneGeometry(baseBoxLength, boxHeight);
         rightGeom.rotateY(Math.PI / 2);
+        // Likewise canvas column zero must be at -Z on both vertical walls.
+        const rightUV = rightGeom.attributes.uv;
+        for (let i = 0; i < rightUV.count; i++) rightUV.setX(i, 1 - rightUV.getX(i));
         const rightWallMesh = createWallMesh(rightGeom, wallRightTex);
         rightWallMesh.position.x = boxWidth / 2;
         cubeWallsGroup.add(rightWallMesh);
@@ -1417,6 +1403,9 @@
         const futureBranchSlices = [[], [], [], []];
         const videoSlices = [];
         const sliceCount = 36;
+        const VIDEO_SAMPLES = 40;
+        let layoutDirty = true;
+        let lastFrameKey = null;
 
         const branchDivergences = [
             new THREE.Vector3(2.4, 2.6, baseBoxLength / 2),
@@ -1429,7 +1418,7 @@
             const canvas = document.createElement('canvas');
             canvas.width = 160; canvas.height = 90;
             const sCtx = canvas.getContext('2d');
-            renderScene(sCtx, 160, 90, tSec, branchId, isPast, true);
+            renderScene(sCtx, 160, 90, tSec, branchId, true);
 
             const tex = new THREE.CanvasTexture(canvas);
             tex.minFilter = THREE.LinearFilter;
@@ -1456,80 +1445,63 @@
 
         const branchColors = [0x00e5ff, 0x10b981, 0xf59e0b, 0xef4444];
 
-        function createWorldlineCurves() {
-            while (worldlinesGroup.children.length) {
-                const child = worldlinesGroup.children.pop();
-                if (child.geometry) child.geometry.dispose();
-                if (child.material) child.material.dispose();
-            }
 
+        // Alternative branches are separated for display. The chosen history
+        // remains centered in cube modes. Frames and worldlines share the transform.
+        function branchOffset(tSec, branchId) {
+            if (tSec <= APP.criticalMoment || (APP.displayMode !== 'exploded' && branchId === APP.activeBranch)) return [0, 0];
+            const progress = (tSec - APP.criticalMoment) / (APP.duration - APP.criticalMoment);
+            const separation = Math.pow(THREE.MathUtils.clamp(progress, 0, 1), 1.6);
+            return [branchDivergences[branchId].x * separation, branchDivergences[branchId].y * separation];
+        }
+
+        function timeZ(tSec) {
+            return -baseBoxLength / 2 + baseBoxLength * THREE.MathUtils.clamp(tSec / APP.duration, 0, 1);
+        }
+
+        function createWorldlineCurves() {
+            for (const child of [...worldlinesGroup.children]) {
+                worldlinesGroup.remove(child);
+                child.geometry.dispose();
+                child.material.dispose();
+            }
+            function addLine(points, color, opacity, branchId) {
+                const geometry = new THREE.BufferGeometry().setFromPoints(points);
+                const material = new THREE.LineBasicMaterial({ color, transparent: true, opacity });
+                const line = new THREE.Line(geometry, material);
+                if (branchId !== undefined) line.userData.branchId = branchId;
+                worldlinesGroup.add(line);
+            }
             if (sourceVideoLoaded) {
-                // Real Video: Pure single temporal axis line along Z through center (0,0)
-                const axisPoints = [
-                    new THREE.Vector3(0, 0, -baseBoxLength / 2),
-                    new THREE.Vector3(0, 0, baseBoxLength / 2)
-                ];
-                const axisGeom = new THREE.BufferGeometry().setFromPoints(axisPoints);
-                const axisMat = new THREE.LineBasicMaterial({
-                    color: 0x00e5ff,
-                    linewidth: 1.5,
-                    transparent: true,
-                    opacity: 0.65
-                });
-                worldlinesGroup.add(new THREE.Line(axisGeom, axisMat));
+                // Without object tracking, this is the temporal axis only.
+                addLine([new THREE.Vector3(0, 0, timeZ(0)), new THREE.Vector3(0, 0, timeZ(APP.duration))], 0x00e5ff, 0.65);
                 return;
             }
 
-            // Synthetic Egg Multiverse: 4 branching worldlines
-            const criticalTime = Math.max(0.001, APP.criticalMoment);
-            const duration = Math.max(criticalTime + 0.001, APP.duration);
-            const criticalNorm = criticalTime / duration;
-
-            const pastPoints = [];
-            const trunkSteps = 24;
-            for (let i = 0; i <= trunkSteps; i++) {
-                const prog = i / trunkSteps;
-                const t = prog * criticalTime;
-                const z = THREE.MathUtils.lerp(-baseBoxLength / 2, -baseBoxLength / 2 + criticalNorm * baseBoxLength, prog);
-                const normYProg = Math.pow(Math.min(1, t / criticalTime), 1.6);
-                const y = THREE.MathUtils.lerp(boxHeight * 0.35, -boxHeight * 0.2, normYProg);
-                pastPoints.push(new THREE.Vector3(0, y, z));
+            function point(t, branchId) {
+                const pose = eggPose(t, branchId);
+                const [x, y] = branchOffset(t, branchId);
+                return new THREE.Vector3(x, y + boxHeight * (0.5 - pose.y), timeZ(t));
             }
-            const pastCurve = new THREE.CatmullRomCurve3(pastPoints);
-            const pastGeom = new THREE.BufferGeometry().setFromPoints(pastCurve.getPoints(50));
-            const pastMat = new THREE.LineBasicMaterial({ color: 0x38bdf8, linewidth: 2, transparent: true, opacity: 0.85 });
-            worldlinesGroup.add(new THREE.Line(pastGeom, pastMat));
-
-            const splitZ = -baseBoxLength / 2 + criticalNorm * baseBoxLength;
-            const splitPoint = pastPoints[pastPoints.length - 1];
-            const forkSphereGeom = new THREE.SphereGeometry(0.24, 16, 16);
-            const forkSphereMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
-            const forkSphere = new THREE.Mesh(forkSphereGeom, forkSphereMat);
-            forkSphere.position.copy(splitPoint);
-            worldlinesGroup.add(forkSphere);
+            const trunk = Array.from({ length: 51 }, (_, i) => point(APP.criticalMoment * i / 50, 0));
+            addLine(trunk, 0x38bdf8, 0.85);
+            const fork = new THREE.Mesh(new THREE.SphereGeometry(0.24, 16, 16), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+            fork.position.copy(trunk[trunk.length - 1]);
+            worldlinesGroup.add(fork);
 
             for (let b = 0; b < 4; b++) {
-                const futurePoints = [splitPoint.clone()];
-                const fSteps = 24;
-                for (let i = 1; i <= fSteps; i++) {
-                    const prog = i / fSteps;
-                    const z = THREE.MathUtils.lerp(splitZ, baseBoxLength / 2, prog);
-                    const sep = Math.pow(THREE.MathUtils.clamp(prog, 0, 1), 1.6);
-                    const x = branchDivergences[b].x * sep;
-                    const y = splitPoint.y + branchDivergences[b].y * sep;
-                    futurePoints.push(new THREE.Vector3(x, y, z));
+                const points = [point(APP.criticalMoment, b)];
+                for (let i = 1; i <= 100; i++) {
+                    const t = APP.criticalMoment + (APP.duration - APP.criticalMoment) * i / 100;
+                    if (eggPose(t, b).shattered) {
+                        // Terminate the intact egg trajectory at its impact.
+                        const impact = eggImpactTime();
+                        points.push(point(Math.min(t, impact), b));
+                        break;
+                    }
+                    points.push(point(t, b));
                 }
-                const fCurve = new THREE.CatmullRomCurve3(futurePoints);
-                const fGeom = new THREE.BufferGeometry().setFromPoints(fCurve.getPoints(50));
-                const fMat = new THREE.LineBasicMaterial({
-                    color: branchColors[b],
-                    linewidth: (b === APP.activeBranch ? 2 : 1),
-                    transparent: true,
-                    opacity: (b === APP.activeBranch ? 0.95 : 0.3)
-                });
-                const fLine = new THREE.Line(fGeom, fMat);
-                fLine.userData = { branchId: b };
-                worldlinesGroup.add(fLine);
+                addLine(points, branchColors[b], b === APP.activeBranch ? 0.95 : 0.3, b);
             }
         }
 
@@ -1563,24 +1535,24 @@
                 const t = norm * APP.duration;
 
                 // Render full frame for this sample
-                renderScene(tempCtx, w, h, t, APP.activeBranch, false, false);
+                renderScene(tempCtx, w, h, t, APP.activeBranch);
 
                 // Top slit: copy horizontal line y = 1 to wallTop at y = s
-                wallTopCtx.drawImage(tempCanvas, 0, 1, w, 1, 0, s, w, 1);
+                wallTopCtx.drawImage(tempCanvas, 0, 0, w, 1, 0, s, w, 1);
 
                 // Bottom slit: copy line y = h - 2 to wallBottom at y = s
-                wallBottomCtx.drawImage(tempCanvas, 0, h - 2, w, 1, 0, s, w, 1);
+                wallBottomCtx.drawImage(tempCanvas, 0, h - 1, w, 1, 0, s, w, 1);
 
                 // Left slit: copy vertical line x = 1 to wallLeft at x = s
-                wallLeftCtx.drawImage(tempCanvas, 1, 0, 1, h, s, 0, 1, h);
+                wallLeftCtx.drawImage(tempCanvas, 0, 0, 1, h, s, 0, 1, h);
 
                 // Right slit: copy vertical line x = w - 2 to wallRight at x = s
-                wallRightCtx.drawImage(tempCanvas, w - 2, 0, 1, h, s, 0, 1, h);
+                wallRightCtx.drawImage(tempCanvas, w - 1, 0, 1, h, s, 0, 1, h);
             }
 
             // Front and Back caps
-            renderScene(capFrontCtx, w, h, 0, 0, false, false);
-            renderScene(capBackCtx, w, h, APP.duration, APP.activeBranch, false, false);
+            renderScene(capFrontCtx, w, h, 0, 0);
+            renderScene(capBackCtx, w, h, APP.duration, APP.activeBranch);
 
             wallTopTex.needsUpdate = true;
             wallBottomTex.needsUpdate = true;
@@ -1595,7 +1567,7 @@
         // =========================================================================
         function disposeSliceMesh(mesh) {
             if (!mesh) return;
-            if (mesh.geometry) mesh.geometry.dispose();
+            // planeGeom is shared with all temporal slices and the now plane.
             if (mesh.material) {
                 if (mesh.material.map) mesh.material.map.dispose();
                 mesh.material.dispose();
@@ -1606,10 +1578,11 @@
             pastSlices.splice(0);
             futureBranchSlices.forEach(a => a.splice(0));
             videoSlices.splice(0);
-            while (slicesContainer.children.length) {
-                const child = slicesContainer.children.pop();
+            for (const child of [...slicesContainer.children]) {
+                slicesContainer.remove(child);
                 disposeSliceMesh(child);
             }
+            layoutDirty = true;
         }
 
         function buildSyntheticVolume() {
@@ -1629,7 +1602,6 @@
                 const z = THREE.MathUtils.lerp(-baseBoxLength / 2, -baseBoxLength / 2 + criticalNorm * baseBoxLength, prog);
                 const mesh = makeSlice(tSec, 0, true);
                 mesh.position.set(0, 0, z);
-                mesh.renderOrder = i;
                 slicesContainer.add(mesh);
                 pastSlices.push(mesh);
             }
@@ -1639,22 +1611,15 @@
                 for (let i = 1; i <= futureSliceCount; i++) {
                     const prog = i / futureSliceCount;
                     const z = THREE.MathUtils.lerp(-baseBoxLength / 2 + criticalNorm * baseBoxLength, baseBoxLength / 2, prog);
-                    const sep = Math.pow(THREE.MathUtils.clamp(prog, 0, 1), 1.6);
-                    const x = branchDivergences[b].x * sep;
-                    // Keep future slice branches aligned with the same split-point
-                    // used by the corresponding worldline curves.
-                    const splitY = -boxHeight * 0.2;
-                    const y = splitY + branchDivergences[b].y * sep;
                     const tSec = criticalTime + prog * (duration - criticalTime);
+                    const [x, y] = branchOffset(tSec, b);
                     const mesh = makeSlice(tSec, b, false);
                     mesh.position.set(x, y, z);
-                    mesh.renderOrder = pastSliceCount + i;
                     slicesContainer.add(mesh);
                     futureBranchSlices[b].push(mesh);
                 }
             }
 
-            createWorldlineCurves();
             generateSyntheticSlitScans();
             applyDisplayMode(APP.displayMode);
         }
@@ -1663,7 +1628,7 @@
             clearTemporalVolume();
 
             const duration = Math.max(0.001, APP.duration);
-            const totalSlices = sliceCount; // 36 slices spanning entire video duration
+            const totalSlices = VIDEO_SAMPLES;
 
             for (let i = 0; i < totalSlices; i++) {
                 const prog = i / Math.max(1, totalSlices - 1);
@@ -1690,13 +1655,11 @@
                 });
                 const mesh = new THREE.Mesh(planeGeom, mat);
                 mesh.position.set(0, 0, z);
-                mesh.renderOrder = i;
-                mesh.userData = { tSec, canvas, tex, synthetic: false };
+                mesh.userData = { tSec, canvas, tex, synthetic: false, ready: false };
                 slicesContainer.add(mesh);
                 videoSlices.push(mesh);
             }
 
-            createWorldlineCurves();
             applyDisplayMode(APP.displayMode);
         }
 
@@ -1712,6 +1675,8 @@
                 if (sbBtn) sbBtn.classList.toggle('active', m === mode);
             });
             applyDisplayMode(mode);
+            layoutDirty = true;
+            updateSimulation(APP.normTime);
         }
 
         function applyDisplayMode(mode) {
@@ -1743,34 +1708,38 @@
         const extractorVideo = document.getElementById('extractor-video');
         let sourceVideoLoaded = false;
         let sourceObjectUrl = null;
-        let volumeExtractionActive = false;
         let extractionGeneration = 0;
+        let sourceFileName = '';
+        let videoFramesDecoded = 0;
+        let pendingVideoSeek = null;
+
 
         function updateSourceMetadata(fileName = 'Egg Free Fall (No Background)') {
+            sourceFileName = fileName;
             document.getElementById('sidebar-source-name').textContent = fileName;
             const footer = document.getElementById('sidebar-meta-footer');
-            if (sourceVideoLoaded && sourceVideo.videoWidth) {
-                footer.innerHTML = `${fileName}<br>${APP.duration.toFixed(2)}s • ${sourceVideo.videoWidth} × ${sourceVideo.videoHeight} • Spacetime Cube<br>${APP.sampleCount} temporal samples • 320 × 180 per frame<br><span style="color:#3f3f46;">Your video stays in this browser.</span>`;
-            } else {
-                footer.innerHTML = `egg_free_fall_multiverse_1080p.mp4<br>10.00s • 1920 × 1080 • Spacetime Cube<br>160 temporal samples • 320 × 180 per frame<br><span style="color:#3f3f46;">Your video stays in this browser.</span>`;
-            }
+            const lines = sourceVideoLoaded
+                ? [fileName, `${APP.duration.toFixed(2)}s • ${sourceVideo.videoWidth} × ${sourceVideo.videoHeight} • Spacetime Cube`,
+                   `${videoFramesDecoded}/${APP.sampleCount} sampled time positions • 320 × 180 per frame`]
+                : ['Procedural egg scenario', '10.00s • Spacetime Cube', '160 time samples • 320 × 180 per frame'];
+            footer.replaceChildren();
+            for (const line of lines) footer.append(document.createTextNode(line), document.createElement('br'));
+            const privacy = document.createElement('span');
+            privacy.style.color = '#3f3f46';
+            privacy.textContent = 'Your video stays in this browser.';
+            footer.append(privacy);
         }
 
         function setVideoFitMode(mode) {
-            APP.videoFitMode = mode === 'cover' ? 'cover' : 'contain';
-            const containBtn = document.getElementById('btn-fit-contain');
-            const coverBtn = document.getElementById('btn-fit-cover');
-            if (containBtn) containBtn.classList.toggle('active', APP.videoFitMode === 'contain');
-            if (coverBtn) coverBtn.classList.toggle('active', APP.videoFitMode === 'cover');
-
-            if (sourceVideoLoaded && sourceVideo && sourceVideo.readyState >= 2) {
-                drawVideoFrameToCanvas(nowCtx, 320, 180, sourceVideo);
-                nowTexture.needsUpdate = true;
-                drawVideoFrameToCanvas(previewCtx, previewCanvas.width, previewCanvas.height, sourceVideo);
-            } else {
-                renderScene(nowCtx, 320, 180, APP.normTime * APP.duration, APP.activeBranch, false, false);
-                nowTexture.needsUpdate = true;
-                renderScene(previewCtx, previewCanvas.width, previewCanvas.height, APP.normTime * APP.duration, APP.activeBranch, false, false);
+            const fit = mode === 'cover' ? 'cover' : 'contain';
+            const changed = fit !== APP.videoFitMode;
+            APP.videoFitMode = fit;
+            document.getElementById('btn-fit-contain').classList.toggle('active', fit === 'contain');
+            document.getElementById('btn-fit-cover').classList.toggle('active', fit === 'cover');
+            if (changed && sourceVideoLoaded) {
+                lastFrameKey = null;
+                rebuildVideoTemporalVolume(++extractionGeneration);
+                updateSimulation(APP.normTime);
             }
         }
 
@@ -1795,59 +1764,35 @@
             return true;
         }
 
-        function extractFrameAtTime(targetSec, targetW = 160, targetH = 90, generation = extractionGeneration) {
-            return new Promise((resolve) => {
-                if (!extractorVideo || !extractorVideo.videoWidth || generation !== extractionGeneration) {
-                    resolve(null);
-                    return;
-                }
 
-                let resolved = false;
-                const cleanup = () => {
-                    extractorVideo.removeEventListener('seeked', onSeeked);
+        function extractFrameAtTime(targetSec, generation) {
+            return new Promise(resolve => {
+                if (generation !== extractionGeneration || !extractorVideo.videoWidth) return resolve(null);
+                const target = Math.max(0, Math.min(extractorVideo.duration - Math.min(0.001, extractorVideo.duration / 2), targetSec));
+                let timer;
+                const finish = canvas => {
                     clearTimeout(timer);
-                };
-                const finish = (canvas) => {
-                    if (resolved) return;
-                    resolved = true;
-                    cleanup();
+                    extractorVideo.removeEventListener('seeked', onFrame);
+                    extractorVideo.removeEventListener('loadeddata', onFrame);
+                    extractorVideo.removeEventListener('error', onError);
                     resolve(canvas);
                 };
-                const timer = setTimeout(() => finish(null), 1000);
-                const onSeeked = () => {
-                    if (generation !== extractionGeneration) {
-                        finish(null);
-                        return;
-                    }
-                    const c = document.createElement('canvas');
-                    c.width = targetW; c.height = targetH;
-                    const cctx = c.getContext('2d');
-                    if (!drawVideoFrameToCanvas(cctx, targetW, targetH, extractorVideo)) {
-                        finish(null);
-                        return;
-                    }
-                    finish(c);
+                const onError = () => finish(null);
+                const onFrame = () => {
+                    if (generation !== extractionGeneration) return finish(null);
+                    if (extractorVideo.seeking || extractorVideo.readyState < 2 || Math.abs(extractorVideo.currentTime - target) > 0.002) return;
+                    const canvas = document.createElement('canvas');
+                    canvas.width = SLIT_W;
+                    canvas.height = SLIT_H;
+                    finish(drawVideoFrameToCanvas(canvas.getContext('2d'), SLIT_W, SLIT_H, extractorVideo) ? canvas : null);
                 };
-
-                extractorVideo.addEventListener('seeked', onSeeked);
+                timer = setTimeout(onError, 2500);
+                extractorVideo.addEventListener('seeked', onFrame);
+                extractorVideo.addEventListener('loadeddata', onFrame);
+                extractorVideo.addEventListener('error', onError);
                 try {
-                    const safeDuration = Math.max(0, Number(extractorVideo.duration) || 0);
-                    const clampedTarget = Math.max(0, Math.min(Math.max(0, safeDuration - 0.001), Number(targetSec) || 0));
-
-                    // Some browsers do not fire `seeked` when assigning currentTime
-                    // to the frame that is already decoded. Draw it directly.
-                    if (extractorVideo.readyState >= 2 && Math.abs(extractorVideo.currentTime - clampedTarget) < 0.004) {
-                        const c = document.createElement('canvas');
-                        c.width = targetW;
-                        c.height = targetH;
-                        const cctx = c.getContext('2d');
-                        if (drawVideoFrameToCanvas(cctx, targetW, targetH, extractorVideo)) {
-                            finish(c);
-                            return;
-                        }
-                    }
-
-                    extractorVideo.currentTime = clampedTarget;
+                    if (Math.abs(extractorVideo.currentTime - target) > 0.000001 || extractorVideo.seeking) extractorVideo.currentTime = target;
+                    onFrame();
                 } catch (_) {
                     finish(null);
                 }
@@ -1856,88 +1801,64 @@
 
         async function rebuildVideoTemporalVolume(generation = extractionGeneration) {
             if (!sourceVideoLoaded || generation !== extractionGeneration) return;
-            volumeExtractionActive = true;
-            const progressIndicator = document.getElementById('video-extract-progress');
-            progressIndicator.style.display = 'block';
+            videoFramesDecoded = 0;
+            const progress = document.getElementById('video-extract-progress');
+            progress.style.display = 'block';
+            const walls = [
+                [wallTopCtx, wallTopTex], [wallBottomCtx, wallBottomTex],
+                [wallLeftCtx, wallLeftTex], [wallRightCtx, wallRightTex],
+                [capFrontCtx, capFrontTex], [capBackCtx, capBackTex]
+            ];
+            for (const [ctx, tex] of walls) {
+                ctx.fillStyle = '#050508';
+                ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+                tex.needsUpdate = true;
+            }
+            for (const slice of videoSlices) {
+                slice.userData.ready = false;
+                slice.visible = false;
+            }
+            updateSourceMetadata(sourceFileName);
+            requestRender();
 
-            // Clear video slit-scan canvases
-            wallTopCtx.fillStyle = '#050508'; wallTopCtx.fillRect(0, 0, SLIT_W, SLIT_T);
-            wallBottomCtx.fillStyle = '#050508'; wallBottomCtx.fillRect(0, 0, SLIT_W, SLIT_T);
-            wallLeftCtx.fillStyle = '#050508'; wallLeftCtx.fillRect(0, 0, SLIT_T, SLIT_H);
-            wallRightCtx.fillStyle = '#050508'; wallRightCtx.fillRect(0, 0, SLIT_T, SLIT_H);
-            capFrontCtx.fillStyle = '#050508'; capFrontCtx.fillRect(0, 0, SLIT_W, SLIT_H);
-            capBackCtx.fillStyle = '#050508'; capBackCtx.fillRect(0, 0, SLIT_W, SLIT_H);
-            wallTopTex.needsUpdate = true;
-            wallBottomTex.needsUpdate = true;
-            wallLeftTex.needsUpdate = true;
-            wallRightTex.needsUpdate = true;
-            capFrontTex.needsUpdate = true;
-            capBackTex.needsUpdate = true;
-
+            // Decode each time position once. The same fitted frame supplies
+            // its internal slice, boundary strips and (at the ends) cap.
             try {
-                const totalSamples = SLIT_T;
-                const sampleStride = Math.max(1, Math.floor(totalSamples / 40));
-
-                for (let s = 0; s < totalSamples; s += sampleStride) {
+                for (let i = 0; i < VIDEO_SAMPLES; i++) {
                     if (generation !== extractionGeneration) return;
-                    const tSec = (s / (totalSamples - 1)) * APP.duration;
-                    progressIndicator.textContent = `Building 4D Spacetime Block: ${Math.round(((s + 1) / totalSamples) * 100)}%`;
-                    
-                    const frameCanvas = await extractFrameAtTime(tSec, SLIT_W, SLIT_H, generation);
+                    progress.textContent = `Building spacetime block: ${i + 1}/${VIDEO_SAMPLES}`;
+                    const t = APP.duration * i / (VIDEO_SAMPLES - 1);
+                    const frame = await extractFrameAtTime(t, generation);
                     if (generation !== extractionGeneration) return;
-
-                    if (frameCanvas) {
-                        for (let fill = 0; fill < sampleStride && (s + fill) < totalSamples; fill++) {
-                            const curY = s + fill;
-                            wallTopCtx.drawImage(frameCanvas, 0, 1, SLIT_W, 1, 0, curY, SLIT_W, 1);
-                            wallBottomCtx.drawImage(frameCanvas, 0, SLIT_H - 2, SLIT_W, 1, 0, curY, SLIT_W, 1);
-                            wallLeftCtx.drawImage(frameCanvas, 1, 0, 1, SLIT_H, curY, 0, 1, SLIT_H);
-                            wallRightCtx.drawImage(frameCanvas, SLIT_W - 2, 0, 1, SLIT_H, curY, 0, 1, SLIT_H);
-                        }
-
-                        if (s === 0) {
-                            capFrontCtx.drawImage(frameCanvas, 0, 0, SLIT_W, SLIT_H);
-                            capFrontTex.needsUpdate = true;
-                        }
-                    }
-                    wallTopTex.needsUpdate = true;
-                    wallBottomTex.needsUpdate = true;
-                    wallLeftTex.needsUpdate = true;
-                    wallRightTex.needsUpdate = true;
-
+                    if (!frame) continue;
+                    videoFramesDecoded++;
+                    const begin = Math.max(0, Math.round((i - 0.5) * (SLIT_T - 1) / (VIDEO_SAMPLES - 1)));
+                    const end = Math.min(SLIT_T, Math.round((i + 0.5) * (SLIT_T - 1) / (VIDEO_SAMPLES - 1)));
+                    const span = end - begin;
+                    wallTopCtx.drawImage(frame, 0, 0, SLIT_W, 1, 0, begin, SLIT_W, span);
+                    wallBottomCtx.drawImage(frame, 0, SLIT_H - 1, SLIT_W, 1, 0, begin, SLIT_W, span);
+                    wallLeftCtx.drawImage(frame, 0, 0, 1, SLIT_H, begin, 0, span, SLIT_H);
+                    wallRightCtx.drawImage(frame, SLIT_W - 1, 0, 1, SLIT_H, begin, 0, span, SLIT_H);
+                    if (i === 0) capFrontCtx.drawImage(frame, 0, 0);
+                    if (i === VIDEO_SAMPLES - 1) capBackCtx.drawImage(frame, 0, 0);
+                    const slice = videoSlices[i];
+                    const ctx = slice.userData.canvas.getContext('2d');
+                    ctx.drawImage(frame, 0, 0, 160, 90);
+                    slice.userData.tex.needsUpdate = true;
+                    slice.userData.ready = true;
+                    slice.visible = true;
+                    for (const [, tex] of walls) tex.needsUpdate = true;
+                    updateSliceOpacity(APP.normTime * APP.duration);
+                    requestRender();
                     await new Promise(requestAnimationFrame);
                 }
-
-                // Extract final frame for back cap
-                const lastFrame = await extractFrameAtTime(APP.duration - 0.001, SLIT_W, SLIT_H, generation);
-                if (lastFrame) {
-                    capBackCtx.drawImage(lastFrame, 0, 0, SLIT_W, SLIT_H);
-                    capBackTex.needsUpdate = true;
-                }
-
-                // Populate all video slices across the full video duration
-                const totalVideoSlices = videoSlices.length;
-                for (let i = 0; i < totalVideoSlices; i++) {
-                    if (generation !== extractionGeneration) return;
-                    const tSec = (i / Math.max(1, totalVideoSlices - 1)) * APP.duration;
-                    const frameCanvas = await extractFrameAtTime(tSec, 160, 90, generation);
-                    if (generation !== extractionGeneration) return;
-                    if (frameCanvas && videoSlices[i]) {
-                        const m = videoSlices[i];
-                        const sCtx = m.userData.canvas.getContext('2d');
-                        sCtx.clearRect(0, 0, 160, 90);
-                        sCtx.drawImage(frameCanvas, 0, 0, 160, 90);
-                        m.userData.tex.needsUpdate = true;
-                        m.userData.tSec = tSec;
-                        m.userData.synthetic = false;
-                    }
-                }
             } catch (err) {
-                if (generation === extractionGeneration) console.warn('Extraction error:', err);
+                if (generation === extractionGeneration) console.warn('Temporal extraction failed:', err);
             } finally {
                 if (generation === extractionGeneration) {
-                    volumeExtractionActive = false;
-                    progressIndicator.style.display = 'none';
+                    updateSourceMetadata(sourceFileName);
+                    progress.style.display = videoFramesDecoded === VIDEO_SAMPLES ? 'none' : 'block';
+                    progress.textContent = `Decoded ${videoFramesDecoded}/${VIDEO_SAMPLES} samples. Missing samples are omitted.`;
                     updateSimulation(APP.normTime);
                 }
             }
@@ -1945,13 +1866,14 @@
 
         function resetToEgg() {
             extractionGeneration++;
-            volumeExtractionActive = false;
             const progressIndicator = document.getElementById('video-extract-progress');
             progressIndicator.style.display = 'none';
 
             if (sourceVideo) sourceVideo.pause();
             if (extractorVideo) extractorVideo.pause();
             sourceVideoLoaded = false;
+            pendingVideoSeek = null;
+            lastFrameKey = null;
 
             if (sourceObjectUrl) {
                 URL.revokeObjectURL(sourceObjectUrl);
@@ -1963,6 +1885,7 @@
             extractorVideo.load();
 
             APP.normTime = APP_DEFAULTS.criticalMoment / APP_DEFAULTS.duration;
+            lastTime = null;
             APP.playing = true;
             APP.speed = 1.0;
             APP.activeBranch = 0;
@@ -1973,7 +1896,6 @@
             APP.duration = APP_DEFAULTS.duration;
             APP.criticalMoment = APP_DEFAULTS.criticalMoment;
             APP.sampleCount = APP_DEFAULTS.sampleCount;
-            APP.videoFitMode = 'contain';
 
             const timeSlider = document.getElementById('sidebar-slider-time');
             timeSlider.min = 0;
@@ -1996,6 +1918,9 @@
             APP.showFramePlane = true;
             APP.showWorldlines = true;
             APP.doubleWireframe = true;
+            innerBoundingBoxMesh.visible = true;
+            cubeWallsGroup.children.forEach(mesh => { mesh.material.opacity = APP.wallOpacity; });
+            updateEndTick();
 
             const playBtn = document.getElementById('btn-play-pause');
             playBtn.textContent = 'Pause';
@@ -2010,112 +1935,79 @@
             setCameraView('orbit');
             lastTriggeredBranch = -1;
             lastSoundTime = -Infinity;
+            refreshBranchLabels();
             updateSimulation(APP.normTime);
 
             const fileInput = document.getElementById('user-video-loader');
             if (fileInput) fileInput.value = '';
         }
 
+
         document.getElementById('user-video-loader').addEventListener('change', async (e) => {
             const file = e.target.files[0];
             if (!file) return;
-
-            if (!file.type.startsWith('video/')) {
+            if (file.type && !file.type.startsWith('video/')) {
                 alert('لطفاً یک فایل ویدیویی معتبر انتخاب کنید.');
                 e.target.value = '';
                 return;
             }
-
             const generation = ++extractionGeneration;
+            const resume = APP.playing;
+            setPlaying(false);
+            sourceVideoLoaded = false;
+            pendingVideoSeek = null;
+            document.getElementById('video-extract-progress').style.display = 'none';
             if (sourceObjectUrl) URL.revokeObjectURL(sourceObjectUrl);
             sourceObjectUrl = URL.createObjectURL(file);
-            sourceVideoLoaded = false;
-            volumeExtractionActive = false;
-            sourceVideo.pause();
-            extractorVideo.pause();
-            sourceVideo.removeAttribute('src');
-            extractorVideo.removeAttribute('src');
-            sourceVideo.load();
-            extractorVideo.load();
-            sourceVideo.src = sourceObjectUrl;
-            extractorVideo.src = sourceObjectUrl;
-            sourceVideo.playbackRate = APP.speed;
-            extractorVideo.playbackRate = 1;
-            sourceVideo.load();
-            extractorVideo.load();
-
+            for (const video of [sourceVideo, extractorVideo]) {
+                video.pause();
+                video.src = sourceObjectUrl;
+                video.load();
+            }
+            function metadata(video) {
+                return new Promise((resolve, reject) => {
+                    if (video.readyState >= 1) return resolve();
+                    const done = (error) => {
+                        clearTimeout(timer);
+                        video.removeEventListener('loadedmetadata', onLoaded);
+                        video.removeEventListener('error', onError);
+                        error ? reject(error) : resolve();
+                    };
+                    const onLoaded = () => done();
+                    const onError = () => done(new Error('Video metadata could not be decoded.'));
+                    const timer = setTimeout(onError, 15000);
+                    video.addEventListener('loadedmetadata', onLoaded);
+                    video.addEventListener('error', onError);
+                });
+            }
             try {
-                await Promise.all([
-                    new Promise((resolve, reject) => {
-                        const onLoaded = () => { cleanup(); resolve(); };
-                        const onError = () => { cleanup(); reject(new Error('Playback video could not be decoded.')); };
-                        const cleanup = () => {
-                            sourceVideo.removeEventListener('loadedmetadata', onLoaded);
-                            sourceVideo.removeEventListener('error', onError);
-                        };
-                        if (sourceVideo.readyState >= 1) resolve();
-                        else {
-                            sourceVideo.addEventListener('loadedmetadata', onLoaded, { once: true });
-                            sourceVideo.addEventListener('error', onError, { once: true });
-                        }
-                    }),
-                    new Promise((resolve, reject) => {
-                        const onLoaded = () => { cleanup(); resolve(); };
-                        const onError = () => { cleanup(); reject(new Error('Extractor video could not be decoded.')); };
-                        const cleanup = () => {
-                            extractorVideo.removeEventListener('loadedmetadata', onLoaded);
-                            extractorVideo.removeEventListener('error', onError);
-                        };
-                        if (extractorVideo.readyState >= 1) resolve();
-                        else {
-                            extractorVideo.addEventListener('loadedmetadata', onLoaded, { once: true });
-                            extractorVideo.addEventListener('error', onError, { once: true });
-                        }
-                    })
-                ]);
-
+                await Promise.all([metadata(sourceVideo), metadata(extractorVideo)]);
                 if (generation !== extractionGeneration) return;
-                if (!Number.isFinite(sourceVideo.duration) || sourceVideo.duration <= 0) throw new Error('Video duration is invalid.');
-
+                if (!Number.isFinite(sourceVideo.duration) || sourceVideo.duration <= 0) throw new Error('Invalid video duration.');
                 sourceVideoLoaded = true;
                 APP.duration = sourceVideo.duration;
-                APP.criticalMoment = THREE.MathUtils.clamp(APP.duration * 0.45, Math.min(0.001, APP.duration * 0.5), Math.max(0.001, APP.duration - 0.001));
-                APP.sampleCount = Math.max(30, Math.round(APP.duration * 30));
-                APP.normTime = APP.criticalMoment / APP.duration;
-                document.getElementById('sidebar-slider-time').max = APP.duration;
-                document.getElementById('sidebar-slider-time').step = Math.max(0.01, APP.duration / 500);
-                document.getElementById('timeline-end-label').textContent = `${APP.duration.toFixed(2)}s`;
-                document.getElementById('timeline-midpoint-label').textContent = `${APP.criticalMoment.toFixed(2)}s (Critical Moment)`;
-                updateSourceMetadata(file.name);
-
-                // Rebuild pure video spacetime volume (no egg branch arms or egg worldlines)
-                buildVideoVolume();
+                APP.criticalMoment = APP.duration / 2;
+                APP.sampleCount = VIDEO_SAMPLES;
+                videoFramesDecoded = 0;
+                lastFrameKey = null;
+                sidebarSliderTime.max = APP.duration;
+                sidebarSliderTime.step = APP.duration / 500;
                 document.getElementById('timeline-start-label').textContent = '0.00s (Video Start)';
-                document.getElementById('timeline-midpoint-label').textContent = `${(APP.duration / 2).toFixed(2)}s (Midpoint)`;
+                document.getElementById('timeline-midpoint-label').textContent = `${APP.criticalMoment.toFixed(2)}s (Midpoint)`;
                 document.getElementById('timeline-branches-label').textContent = 'Continuous Spacetime';
-                updateSimulation(APP.normTime);
+                document.getElementById('timeline-end-label').textContent = `${APP.duration.toFixed(2)}s`;
+                updateEndTick();
+                updateSourceMetadata(file.name);
+                buildVideoVolume();
+                refreshBranchLabels();
+                seekNormalized(0.5);
+                if (resume) setPlaying(true);
                 rebuildVideoTemporalVolume(generation);
             } catch (err) {
-                console.error(err);
                 if (generation !== extractionGeneration) return;
-                sourceVideoLoaded = false;
-                if (sourceVideo) sourceVideo.pause();
-                if (extractorVideo) extractorVideo.pause();
-                if (sourceObjectUrl) {
-                    URL.revokeObjectURL(sourceObjectUrl);
-                    sourceObjectUrl = null;
-                }
-                sourceVideo.removeAttribute('src');
-                extractorVideo.removeAttribute('src');
-                sourceVideo.load();
-                extractorVideo.load();
-                APP.duration = APP_DEFAULTS.duration;
-                APP.criticalMoment = APP_DEFAULTS.criticalMoment;
-                APP.sampleCount = APP_DEFAULTS.sampleCount;
-                buildSyntheticVolume();
-                updateSourceMetadata();
-                updateSimulation(0.45);
-                alert('فایل ویدیویی در مرورگر قابل رمزگشایی نبود؛ مدل فیزیکی پیش‌فرض فعال ماند.');
+                console.error(err);
+                resetToEgg();
+                alert('فایل ویدیویی در مرورگر قابل رمزگشایی نبود؛ مدل پیش‌فرض فعال است.');
             }
         });
 
@@ -2134,284 +2026,194 @@
         const groovePastBar = document.getElementById('groove-past-bar');
         const grooveFutureBar = document.getElementById('groove-future-bar');
 
+
         function formatClock(seconds) {
-            const safe = Math.max(0, Number(seconds) || 0);
-            const minutes = Math.floor(safe / 60);
-            const secs = safe % 60;
+            const centiseconds = Math.round(Math.max(0, Number(seconds) || 0) * 100);
+            const minutes = Math.floor(centiseconds / 6000);
+            const secs = (centiseconds % 6000) / 100;
             return String(minutes).padStart(2, '0') + ':' + secs.toFixed(2).padStart(5, '0');
+        }
+
+        function updateSpatialLayout() {
+            const depthScale = APP.timeDepth / APP_DEFAULTS.timeDepth;
+            boundingBoxMesh.scale.z = depthScale;
+            innerBoundingBoxMesh.scale.z = depthScale;
+            tickStart.position.z = timeZ(0) * depthScale;
+            tickEnd.position.z = timeZ(APP.duration) * depthScale;
+            // Cap positions are local to this group; scaling the parent is enough.
+            cubeWallsGroup.scale.z = depthScale;
+            slicesContainer.scale.z = depthScale;
+            worldlinesGroup.scale.z = depthScale;
+            for (const slice of pastSlices) slice.position.set(0, 0, timeZ(slice.userData.tSec));
+            for (const slice of videoSlices) slice.position.set(0, 0, timeZ(slice.userData.tSec));
+            for (let b = 0; b < 4; b++) {
+                for (const slice of futureBranchSlices[b]) {
+                    const [x, y] = branchOffset(slice.userData.tSec, b);
+                    slice.position.set(x, y, timeZ(slice.userData.tSec));
+                    slice.visible = true;
+                }
+            }
+            createWorldlineCurves();
+            layoutDirty = false;
+        }
+
+        function updateSliceOpacity(timeSec) {
+            if (!slicesContainer.visible) return;
+            const update = (slice, selected) => {
+                if (!slice.visible) return;
+                const difference = Math.abs(slice.userData.tSec - timeSec);
+                const fade = 1 - THREE.MathUtils.clamp(difference / APP.timeDepth, 0, 1) * 0.55;
+                const emphasis = selected ? Math.max(0, 1 - difference / (APP.duration * 0.22)) * 0.25 : 0;
+                const base = slice.userData.tSec < timeSec ? APP.pastOpacity : APP.futureOpacity;
+                slice.material.opacity = Math.min(1, base * (fade + emphasis) * (selected ? 1 : 0.32));
+            };
+            if (sourceVideoLoaded) {
+                for (const slice of videoSlices) update(slice, true);
+            } else {
+                for (const slice of pastSlices) update(slice, true);
+                for (let b = 0; b < 4; b++) {
+                    for (const slice of futureBranchSlices[b]) update(slice, b === APP.activeBranch);
+                }
+            }
+        }
+
+        function updateSelectedFrame(timeSec) {
+            const waiting = sourceVideoLoaded && (sourceVideo.seeking || pendingVideoSeek !== null || sourceVideo.readyState < 2);
+            const key = sourceVideoLoaded
+                ? `video:${waiting ? 'waiting' : sourceVideo.currentTime}:${APP.videoFitMode}`
+                : `egg:${timeSec}:${APP.activeBranch}`;
+            if (key === lastFrameKey) return;
+            lastFrameKey = key;
+            if (waiting) {
+                nowCtx.fillStyle = '#050508';
+                nowCtx.fillRect(0, 0, 320, 180);
+                nowCtx.fillStyle = '#a1a1aa';
+                nowCtx.font = '12px monospace';
+                nowCtx.textAlign = 'center';
+                nowCtx.fillText('Decoding selected frame…', 160, 90);
+            } else if (sourceVideoLoaded) {
+                drawVideoFrameToCanvas(nowCtx, 320, 180);
+            } else {
+                renderScene(nowCtx, 320, 180, timeSec, APP.activeBranch);
+            }
+            previewCtx.clearRect(0, 0, previewCanvas.width, previewCanvas.height);
+            previewCtx.drawImage(nowCanvas, 0, 0, previewCanvas.width, previewCanvas.height);
+            nowTexture.needsUpdate = true;
+        }
+
+        function refreshBranchLabels() {
+            const labels = ['Caught by hand (گرفتن با دست)', 'Lands safely intact (سالم ماندن)', 'Lands & cracks (ترک خوردن)', 'Shatters & splatters (شکستن کامل)'];
+            const shortNames = ['دست', 'سالم', 'ترک', 'شکستن'];
+            sfBranchPill.textContent = sourceVideoLoaded ? 'Real Video Continuum (پیوستار ویدیوی واقعی)' : `Branch ${APP.activeBranch + 1}: ${labels[APP.activeBranch]}`;
+            document.getElementById('sidebar-branch-indicator').textContent = sourceVideoLoaded ? 'Single Timeline (تک‌خط زمانی)' : `Branch ${APP.activeBranch + 1}: ${shortNames[APP.activeBranch]}`;
+            document.getElementById('trajectory-label').textContent = sourceVideoLoaded ? 'Time Axis' : 'Worldline Paths';
+            document.getElementById('branch-controls-wrapper').style.opacity = sourceVideoLoaded ? '0.3' : '1';
+            document.getElementById('branch-video-note').style.display = sourceVideoLoaded ? 'block' : 'none';
+            for (let i = 0; i < 4; i++) {
+                const button = document.getElementById(`btn-choice-${i + 1}`);
+                button.disabled = sourceVideoLoaded;
+                button.classList.toggle('active', !sourceVideoLoaded && i === APP.activeBranch);
+            }
         }
 
         function updateSimulation(norm) {
             APP.normTime = THREE.MathUtils.clamp(Number(norm) || 0, 0, 1);
+            const timeSec = APP.normTime * APP.duration;
             masterScrubInput.value = APP.normTime;
             playheadCursor.style.left = (APP.normTime * 100) + '%';
             groovePastBar.style.width = (APP.normTime * 100) + '%';
             grooveFutureBar.style.width = ((1 - APP.normTime) * 100) + '%';
-
-            const timeSec = APP.normTime * APP.duration;
             sidebarValTime.textContent = timeSec.toFixed(2);
             sidebarSliderTime.value = timeSec;
             sfTimestampText.textContent = formatClock(timeSec);
-
-            const sampleIdx = Math.min(APP.sampleCount - 1, Math.floor(APP.normTime * APP.sampleCount));
+            const sampleIdx = 1 + Math.round(APP.normTime * (APP.sampleCount - 1));
             sfSampleNum.textContent = `Sample ${String(sampleIdx).padStart(3, '0')} / ${APP.sampleCount}`;
+            if (layoutDirty) updateSpatialLayout();
+            const [x, y] = sourceVideoLoaded ? [0, 0] : branchOffset(timeSec, APP.activeBranch);
+            nowPlaneMesh.position.set(x, y, timeZ(timeSec) * APP.timeDepth / APP_DEFAULTS.timeDepth);
+            updateSelectedFrame(timeSec);
+            updateSliceOpacity(timeSec);
 
-            // --- NOW FRAME CUTTING PLANE ALIGNMENT ---
-            const depthScale = Math.max(0.1, APP.timeDepth / 3.0);
-            const zPlane = THREE.MathUtils.lerp(-baseBoxLength / 2, baseBoxLength / 2, APP.normTime) * depthScale;
-            nowPlaneMesh.position.z = zPlane;
-
-            if (sourceVideoLoaded) {
-                nowPlaneMesh.position.x = 0;
-                nowPlaneMesh.position.y = 0;
-            } else {
-                const criticalNorm = APP.duration > 0 ? APP.criticalMoment / APP.duration : 0.45;
-                if (APP.displayMode === 'exploded' && APP.normTime > criticalNorm) {
-                    const fProg = (APP.normTime - criticalNorm) / Math.max(0.001, 1 - criticalNorm);
-                    const sep = Math.pow(THREE.MathUtils.clamp(fProg, 0, 1), 1.6);
-                    nowPlaneMesh.position.x = branchDivergences[APP.activeBranch].x * sep;
-                    nowPlaneMesh.position.y = branchDivergences[APP.activeBranch].y * sep;
-                } else {
-                    nowPlaneMesh.position.x = 0;
-                    nowPlaneMesh.position.y = 0;
-                }
-            }
-
-            // Sync Video / Synthetic Frame
-            if (sourceVideoLoaded) {
-                if (!APP.playing || Math.abs(sourceVideo.currentTime - timeSec) > 0.3) {
-                    try {
-                        sourceVideo.currentTime = timeSec;
-                    } catch (_) {}
-                }
-                drawVideoFrameToCanvas(nowCtx, 320, 180, sourceVideo);
-                nowTexture.needsUpdate = true;
-                drawVideoFrameToCanvas(previewCtx, previewCanvas.width, previewCanvas.height, sourceVideo);
-            } else {
-                renderScene(nowCtx, 320, 180, timeSec, APP.activeBranch, false, false);
-                nowTexture.needsUpdate = true;
-                renderScene(previewCtx, previewCanvas.width, previewCanvas.height, timeSec, APP.activeBranch, false, false);
-            }
-
-            // --- AUDIO TRIGGER ---
             if (audioEnabled && !sourceVideoLoaded) {
                 if (Math.abs(timeSec - APP.criticalMoment) < Math.max(0.08, APP.duration * 0.008) && Math.abs(lastSoundTime - timeSec) > 0.3) {
                     playBeep(520, 0.12, 'triangle', 0.2);
                     lastSoundTime = timeSec;
-                } else if (timeSec > APP.criticalMoment + Math.max(0.1, APP.duration * 0.01) && lastTriggeredBranch !== APP.activeBranch && Math.abs(lastSoundTime - timeSec) > 0.6) {
+                }
+                const contactTime = APP.activeBranch === 0 ? APP.criticalMoment + 0.1 : eggImpactTime();
+                if (timeSec >= contactTime && lastTriggeredBranch !== APP.activeBranch) {
                     playBranchSound(APP.activeBranch);
                     lastTriggeredBranch = APP.activeBranch;
                     lastSoundTime = timeSec;
                 }
             }
-
-            // --- VOLUMETRIC SCALING WITH TIME DEPTH ---
-            boundingBoxMesh.scale.z = depthScale;
-            innerBoundingBoxMesh.scale.z = depthScale;
-            tickStart.position.z = - (baseBoxLength * depthScale) / 2;
-            tickEnd.position.z = (baseBoxLength * depthScale) / 2;
-
-            // Cube Walls scaling
-            cubeWallsGroup.scale.z = depthScale;
-            capFrontMesh.position.z = - (baseBoxLength * depthScale) / 2;
-            capBackMesh.position.z = (baseBoxLength * depthScale) / 2;
-
-            // Update Slices in Hybrid/Exploded mode.
-            // IMPORTANT: the block-universe volume contains the complete temporal
-            // history, not just a moving window around "now". Time depth controls
-            // the physical depth and the local optical emphasis; it must not hide
-            // the rest of the past/future.
-            const nowZ = nowPlaneMesh.position.z;
-            const fullSpan = Math.max(0.001, baseBoxLength * depthScale);
-            const opticalSpan = Math.max(0.05, APP.timeDepth);
-            const opacityFade = (distanceSec) => {
-                // Keep distant slices visible, but make the selected temporal
-                // neighborhood more prominent without turning the rest invisible.
-                const fade = THREE.MathUtils.clamp(distanceSec / opticalSpan, 0, 1);
-                return 1.0 - fade * 0.55;
-            };
-
-            if (sourceVideoLoaded) {
-                videoSlices.forEach((m) => {
-                    const prog = APP.duration > 0 ? m.userData.tSec / APP.duration : 0;
-                    const physicalZ = THREE.MathUtils.lerp(-baseBoxLength / 2, baseBoxLength / 2, prog) * depthScale;
-                    m.position.z = physicalZ;
-                    m.position.x = 0;
-                    m.position.y = 0;
-                    m.visible = true;
-
-                    const isPast = m.userData.tSec < timeSec;
-                    const baseOpacity = isPast ? APP.pastOpacity : APP.futureOpacity;
-                    const distanceSec = Math.abs(m.userData.tSec - timeSec);
-                    const distToNow = Math.abs(physicalZ - nowZ);
-                    const proximityGlow = Math.max(0, 1 - (distToNow / (fullSpan * 0.22)));
-
-                    m.material.opacity = Math.min(
-                        1.0,
-                        baseOpacity * opacityFade(distanceSec) + proximityGlow * 0.25
-                    );
-                });
-            } else {
-                pastSlices.forEach((m) => {
-                    const tNorm = APP.criticalMoment > 0 ? THREE.MathUtils.clamp(m.userData.tSec / APP.criticalMoment, 0, 1) : 0;
-                    const physicalZ = THREE.MathUtils.lerp(
-                        -baseBoxLength / 2,
-                        -baseBoxLength / 2 + (APP.criticalMoment / Math.max(APP.duration, 0.001)) * baseBoxLength,
-                        tNorm
-                    ) * depthScale;
-                    m.position.z = physicalZ;
-                    m.position.x = 0;
-                    m.position.y = 0;
-                    m.visible = true;
-
-                    const isPast = m.userData.tSec < timeSec;
-                    const baseOpacity = isPast ? APP.pastOpacity : APP.futureOpacity;
-                    const distanceSec = Math.abs(m.userData.tSec - timeSec);
-                    const distToNow = Math.abs(physicalZ - nowZ);
-                    const proximityGlow = Math.max(0, 1 - (distToNow / (fullSpan * 0.22)));
-
-                    m.material.opacity = Math.min(
-                        1.0,
-                        baseOpacity * opacityFade(distanceSec) + proximityGlow * 0.25
-                    );
-                });
-
-                for (let b = 0; b < 4; b++) {
-                    const isChosen = (b === APP.activeBranch);
-                    const branchBasePastOpacity = isChosen ? APP.pastOpacity : (APP.pastOpacity * 0.32);
-                    const branchBaseFutureOpacity = isChosen ? APP.futureOpacity : (APP.futureOpacity * 0.32);
-
-                    futureBranchSlices[b].forEach((m) => {
-                        const prog = (m.userData.tSec - APP.criticalMoment) / Math.max(0.001, APP.duration - APP.criticalMoment);
-                        const criticalZ = -baseBoxLength / 2 + (APP.criticalMoment / Math.max(APP.duration, 0.001)) * baseBoxLength;
-                        const physicalZ = THREE.MathUtils.lerp(
-                            criticalZ,
-                            baseBoxLength / 2,
-                            THREE.MathUtils.clamp(prog, 0, 1)
-                        ) * depthScale;
-                        m.position.z = physicalZ;
-
-                        const sep = Math.pow(THREE.MathUtils.clamp(prog, 0, 1), 1.6);
-                        m.position.x = branchDivergences[b].x * sep;
-                        m.position.y = (-boxHeight * 0.2) + branchDivergences[b].y * sep;
-
-                        m.visible = true;
-
-                        const isPast = m.userData.tSec < timeSec;
-                        const baseOpacity = isPast ? branchBasePastOpacity : branchBaseFutureOpacity;
-                        const distanceSec = Math.abs(m.userData.tSec - timeSec);
-                        const distToNow = Math.abs(physicalZ - nowZ);
-                        const proximityGlow = isChosen
-                            ? Math.max(0, 1 - (distToNow / (fullSpan * 0.22)))
-                            : 0;
-
-                        m.material.opacity = Math.min(
-                            1.0,
-                            baseOpacity * opacityFade(distanceSec) + proximityGlow * 0.25
-                        );
-                    });
-                }
-            }
-
-            worldlinesGroup.scale.z = depthScale;
-            worldlinesGroup.children.forEach(c => {
-                if (c.userData && c.userData.branchId !== undefined) {
-                    const isAct = (c.userData.branchId === APP.activeBranch);
-                    c.material.opacity = isAct ? 0.95 : 0.25;
-                }
-            });
-
-            // Branch Labels & Badges
-            if (sourceVideoLoaded) {
-                sfBranchPill.textContent = "Real Video Continuum (پیوستار ویدیوی واقعی)";
-                document.getElementById('sidebar-branch-indicator').textContent = "Single Timeline (تک‌خط زمانی)";
-                const wrapper = document.getElementById('branch-controls-wrapper');
-                if (wrapper) {
-                    wrapper.style.opacity = '0.3';
-                    wrapper.style.pointerEvents = 'none';
-                }
-                const note = document.getElementById('branch-video-note');
-                if (note) note.style.display = 'block';
-            } else {
-                const branchLabels = [
-                    "Branch 1: Caught by hand (گرفتن با دست)",
-                    "Branch 2: Lands safely intact (سالم ماندن)",
-                    "Branch 3: Lands & cracks (ترک خوردن)",
-                    "Branch 4: Shatters & splatters (شکستن کامل)"
-                ];
-                sfBranchPill.textContent = branchLabels[APP.activeBranch];
-
-                const branchShortNames = ["Branch 1: دست", "Branch 2: سالم", "Branch 3: ترک", "Branch 4: شکستن"];
-                document.getElementById('sidebar-branch-indicator').textContent = branchShortNames[APP.activeBranch];
-                const wrapper = document.getElementById('branch-controls-wrapper');
-                if (wrapper) {
-                    wrapper.style.opacity = '1.0';
-                    wrapper.style.pointerEvents = 'auto';
-                }
-                const note = document.getElementById('branch-video-note');
-                if (note) note.style.display = 'none';
-
-                for (let i = 0; i < 4; i++) {
-                    const btn = document.getElementById(`btn-choice-${i+1}`);
-                    if (btn) btn.classList.toggle('active', i === APP.activeBranch);
-                }
-            }
+            requestRender();
         }
 
         // =========================================================================
         // 14. TIMELINE CONTROLS & LISTENERS
         // =========================================================================
-        masterScrubInput.addEventListener('input', (e) => {
-            APP.playing = false;
-            document.getElementById('btn-play-pause').textContent = "Play";
-            updateSimulation(parseFloat(e.target.value));
-        });
 
-        sidebarSliderTime.addEventListener('input', (e) => {
-            APP.playing = false;
-            document.getElementById('btn-play-pause').textContent = "Play";
-            updateSimulation(parseFloat(e.target.value) / Math.max(APP.duration, 0.001));
-        });
+        masterScrubInput.addEventListener('input', e => seekNormalized(parseFloat(e.target.value)));
+        sidebarSliderTime.addEventListener('input', e => seekNormalized(parseFloat(e.target.value) / APP.duration));
+
+        function startSourcePlayback() {
+            const url = sourceObjectUrl;
+            sourceVideo.playbackRate = APP.speed;
+            sourceVideo.play().catch(() => {
+                if (sourceVideoLoaded && APP.playing && url === sourceObjectUrl) setPlaying(false);
+            });
+        }
+
+        function setPlaying(playing) {
+            if (APP.playing !== playing) lastTime = null;
+            APP.playing = playing;
+            document.getElementById('btn-play-pause').textContent = playing ? 'Pause' : 'Play';
+            if (sourceVideoLoaded) {
+                if (playing) {
+                    if (pendingVideoSeek === null) startSourcePlayback();
+                } else sourceVideo.pause();
+            }
+            requestRender();
+        }
 
         function togglePlayback() {
-            APP.playing = !APP.playing;
-            document.getElementById('btn-play-pause').textContent = APP.playing ? "Pause" : "Play";
-            if (audioCtx && audioCtx.state === 'suspended' && audioEnabled) {
-                audioCtx.resume();
-            }
-            if (sourceVideoLoaded) {
-                if (APP.playing) {
-                    sourceVideo.play().catch(() => {
-                        APP.playing = false;
-                        document.getElementById('btn-play-pause').textContent = "Play";
-                    });
-                } else {
-                    sourceVideo.pause();
-                }
-            }
+            if (audioCtx && audioCtx.state === 'suspended' && audioEnabled) audioCtx.resume();
+            if (!APP.playing && APP.normTime >= 1) seekNormalized(0);
+            setPlaying(!APP.playing);
         }
 
         function seekNormalized(val) {
-            APP.playing = false;
-            document.getElementById('btn-play-pause').textContent = 'Play';
-            if (sourceVideoLoaded) {
-                sourceVideo.pause();
-                sourceVideo.currentTime = val * APP.duration;
-            }
+            setPlaying(false);
+            const norm = THREE.MathUtils.clamp(val, 0, 1);
             lastTriggeredBranch = -1;
-            updateSimulation(val);
+            if (sourceVideoLoaded) {
+                const target = Math.min(norm * APP.duration, APP.duration - Math.min(0.001, APP.duration / 2));
+                pendingVideoSeek = target;
+                lastFrameKey = null;
+                try {
+                    if (sourceVideo.seeking || Math.abs(sourceVideo.currentTime - target) > 0.000001) {
+                        sourceVideo.currentTime = target;
+                    } else if (sourceVideo.readyState >= 2) {
+                        pendingVideoSeek = null;
+                    }
+                } catch (_) {
+                    pendingVideoSeek = null;
+                    updateSimulation(sourceVideo.currentTime / APP.duration);
+                    return;
+                }
+            }
+            updateSimulation(norm);
         }
 
         function pickBranch(bId) {
+            if (sourceVideoLoaded || bId === APP.activeBranch) return;
             APP.activeBranch = bId;
             lastTriggeredBranch = -1;
-            if (!sourceVideoLoaded) {
-                generateSyntheticSlitScans();
-            }
+            layoutDirty = true;
+            generateSyntheticSlitScans();
+            refreshBranchLabels();
             updateSimulation(APP.normTime);
-            if (audioEnabled) {
-                playBeep(480 + bId * 80, 0.08, 'sine', 0.15);
-            }
+            if (audioEnabled) playBeep(480 + bId * 80, 0.08, 'sine', 0.15);
         }
 
         // =========================================================================
@@ -2439,6 +2241,7 @@
                 camera.position.set(0, 0, 36);
             }
             controls.update();
+            requestRender();
         }
 
         // =========================================================================
@@ -2446,13 +2249,14 @@
         // =========================================================================
         window.addEventListener('keydown', (e) => {
             if (e.target.tagName === 'INPUT') {
-                if (e.key === ' ' || e.code === 'Space') {
+                if (e.target.type === 'range' && (e.key === ' ' || e.code === 'Space')) {
                     e.preventDefault();
                     togglePlayback();
                 }
                 return;
             }
 
+            if (e.target.tagName === 'BUTTON' && (e.key === ' ' || e.code === 'Space')) return;
             if (e.key === ' ' || e.code === 'Space') {
                 e.preventDefault();
                 togglePlayback();
@@ -2477,10 +2281,10 @@
                 pickBranch((APP.activeBranch + 1) % 4);
             } else if (e.key === 'ArrowLeft') {
                 e.preventDefault();
-                seekNormalized(Math.max(0, APP.normTime - 0.015));
+                seekNormalized(Math.max(0, APP.normTime - 1 / (APP.sampleCount - 1)));
             } else if (e.key === 'ArrowRight') {
                 e.preventDefault();
-                seekNormalized(Math.min(1, APP.normTime + 0.015));
+                seekNormalized(Math.min(1, APP.normTime + 1 / (APP.sampleCount - 1)));
             }
         });
 
@@ -2493,16 +2297,19 @@
             cubeWallsGroup.children.forEach(m => {
                 if (m.material) m.material.opacity = APP.wallOpacity;
             });
+            requestRender();
         });
 
         document.getElementById('checkbox-double-wireframe').addEventListener('change', (e) => {
             APP.doubleWireframe = e.target.checked;
             innerBoundingBoxMesh.visible = APP.doubleWireframe;
+            requestRender();
         });
 
         document.getElementById('slider-time-depth').addEventListener('input', (e) => {
             APP.timeDepth = parseFloat(e.target.value);
             document.getElementById('val-time-depth').textContent = APP.timeDepth.toFixed(2);
+            layoutDirty = true;
             updateSimulation(APP.normTime);
         });
 
@@ -2530,11 +2337,13 @@
         document.getElementById('checkbox-frame-plane').addEventListener('change', (e) => {
             APP.showFramePlane = e.target.checked;
             nowPlaneMesh.visible = APP.showFramePlane;
+            requestRender();
         });
 
         document.getElementById('checkbox-worldline-paths').addEventListener('change', (e) => {
             APP.showWorldlines = e.target.checked;
             worldlinesGroup.visible = APP.showWorldlines;
+            requestRender();
         });
 
         function toggleSidebarView() {
@@ -2553,19 +2362,30 @@
         // =========================================================================
         // 18. VIDEO EVENT LISTENERS
         // =========================================================================
+
         sourceVideo.addEventListener('ended', () => {
-            if (sourceVideoLoaded) {
-                APP.playing = false;
-                document.getElementById('btn-play-pause').textContent = 'Play';
-                updateSimulation(1);
-            }
+            if (!sourceVideoLoaded) return;
+            pendingVideoSeek = null;
+            setPlaying(false);
+            updateSimulation(1);
         });
 
-        sourceVideo.addEventListener('timeupdate', () => {
-            if (sourceVideoLoaded && APP.playing && sourceVideo.duration) {
-                const norm = sourceVideo.currentTime / sourceVideo.duration;
-                updateSimulation(norm);
-            }
+        function updateDecodedSelection() {
+            if (!sourceVideoLoaded || sourceVideo.seeking || sourceVideo.readyState < 2) return;
+            // Once the latest seek settles, its decoded frame is authoritative.
+            pendingVideoSeek = null;
+            lastFrameKey = null;
+            updateSimulation(APP.playing ? sourceVideo.currentTime / APP.duration : APP.normTime);
+            if (APP.playing && sourceVideo.paused) startSourcePlayback();
+        }
+        sourceVideo.addEventListener('seeked', updateDecodedSelection);
+        sourceVideo.addEventListener('loadeddata', updateDecodedSelection);
+        sourceVideo.addEventListener('error', () => {
+            if (!sourceVideoLoaded) return;
+            pendingVideoSeek = null;
+            setPlaying(false);
+            lastFrameKey = null;
+            updateSimulation(APP.normTime);
         });
 
         window.addEventListener('beforeunload', () => {
@@ -2580,41 +2400,35 @@
         // =========================================================================
         // 19. MAIN ANIMATION & RENDER LOOP
         // =========================================================================
-        let lastTime = performance.now();
+
+        let lastTime = null;
+        let renderRequest = null;
+        function requestRender() {
+            if (renderRequest === null) renderRequest = requestAnimationFrame(animate);
+        }
 
         function animate(currentTime) {
-            requestAnimationFrame(animate);
-
-            const dt = (currentTime - lastTime) / 1000;
+            renderRequest = null;
+            const dt = lastTime === null ? 0 : Math.max(0, (currentTime - lastTime) / 1000);
             lastTime = currentTime;
-
             if (APP.playing) {
                 if (sourceVideoLoaded) {
-                    if (sourceVideo.paused) {
-                        sourceVideo.play().catch(() => {});
-                    }
-                    sourceVideo.playbackRate = APP.speed;
-                    extractorVideo.playbackRate = 1;
-                    if (sourceVideo.readyState >= 2 && Number.isFinite(sourceVideo.duration) && sourceVideo.duration > 0) {
-                        // Keep the playhead, cutting plane, slice emphasis and preview
-                        // synchronized with the actual decoded video clock at frame rate,
-                        // rather than waiting for the much lower-frequency `timeupdate` event.
-                        updateSimulation(sourceVideo.currentTime / sourceVideo.duration);
+                    if (!sourceVideo.seeking && pendingVideoSeek === null && sourceVideo.readyState >= 2) {
+                        updateSimulation(sourceVideo.currentTime / APP.duration);
                     }
                 } else {
-                    let nextNorm = APP.normTime + (dt * APP.speed) / Math.max(APP.duration, 0.001);
-                    if (nextNorm > 1.0) {
-                        nextNorm = 0.0;
+                    let nextNorm = APP.normTime + dt * APP.speed / APP.duration;
+                    if (nextNorm > 1) {
+                        nextNorm %= 1;
                         lastTriggeredBranch = -1;
                     }
                     updateSimulation(nextNorm);
                 }
-            } else if (sourceVideoLoaded && !sourceVideo.paused) {
-                sourceVideo.pause();
             }
-
             controls.update();
             renderer.render(scene, camera);
+            if (APP.playing) requestRender();
+            if (renderRequest === null) lastTime = null;
         }
 
         // =========================================================================
@@ -2624,6 +2438,7 @@
             camera.aspect = window.innerWidth / window.innerHeight;
             camera.updateProjectionMatrix();
             renderer.setSize(window.innerWidth, window.innerHeight);
+            requestRender();
         });
 
         document.querySelectorAll('.clickable').forEach(el => {
@@ -2638,12 +2453,14 @@
         document.getElementById('timeline-midpoint-label').textContent = `${APP.criticalMoment.toFixed(2)}s (Critical Moment)`;
         document.getElementById('timeline-end-label').textContent = `${APP.duration.toFixed(2)}s`;
         
-        setDisplayMode('crystal');
+        controls.addEventListener('change', requestRender);
+        document.addEventListener('visibilitychange', () => { lastTime = null; });
         // Build the default Egg spacetime volume on first load as well as on reset.
         // Without this call the initial scene contains only the moving "now" plane.
         buildSyntheticVolume();
+        refreshBranchLabels();
         updateSimulation(0.45);
-        animate(performance.now());
+        requestRender();
     </script>
 </body>
 </html>
